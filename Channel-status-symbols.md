@@ -4,7 +4,7 @@ codes used ASCII control values
 | Symbol        | INT value     | HTML code     | HTML display |
 | ------------- | ------------- | ------------- | ------------ |
 | D             | 68            |
-| Ÿ             | 50616         | 376           | &#376;       |
+| ƒ or Ÿ        | 50616         | 402           | &#402;       |
 | F             | 70            |
 | f             | 102           |
 | N             | 78            |
