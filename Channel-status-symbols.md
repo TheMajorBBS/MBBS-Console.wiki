@@ -1,3 +1,6 @@
+Note: Display value in Symbol column may not be accurate as some
+codes used ASCII control values
+
 | Symbol        | INT value     | HTML code     | HTML display |
 | ------------- | ------------- | ------------- | ------------ |
 | €             | 14854488      | 8364          | &#8364;      | 
