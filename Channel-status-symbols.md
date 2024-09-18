@@ -12,6 +12,7 @@ codes used ASCII control values
 | M             | 77            |
 | w             | 119           |
 | W             | 87            |
+| C             | 67            |
 | #             | 35            |
 | .             | 46            |
 | ?             | 63            |
